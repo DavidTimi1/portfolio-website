@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Ubuntu_Sans } from "next/font/google";
 import "../globals.css";
-import { GlassNav } from "@/components/ui/glass-nav";
-import { MobileNav } from "@/components/ui/mobile-nav";
-import { CustomCursor } from "@/components/ui/custom-cursor";
-import { CliWindow } from "@/components/terminal/cli-window";
+import { SiteChrome } from "@/components/ui/site-chrome";
 import { Toaster } from "@/components/ui/sonner";
 import { ActiveSectionProvider } from "@/components/providers/active-section-context";
 import { QCProvider } from "@/components/providers/query-client-context";
@@ -61,10 +58,7 @@ export default function RootLayout({
         <div className="fixed inset-0 z-[-1] bg-zinc-900" />
         <QCProvider>
           <ActiveSectionProvider>
-            <GlassNav />
-            <MobileNav />
-            <CustomCursor />
-            <CliWindow />
+            <SiteChrome />
             {children}
           </ActiveSectionProvider>
         </QCProvider>
