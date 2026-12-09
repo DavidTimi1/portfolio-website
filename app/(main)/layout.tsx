@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     type: "article",
     title: title,
     description: description,
-    images: '/assets/banner.png'
+    images: '/assets/resume-preview.png'
   },
   twitter: {
   // field to add other socials of me
     card: "summary_large_image",
     site: "@DavidTimi_1",
     creator: "@DavidTimi_1",
-    images: '/assets/banner.png'
+    images: '/assets/resume-preview.png'
   },
   alternates: {
     canonical: 'https://davidtimi1-github-io.vercel.app'

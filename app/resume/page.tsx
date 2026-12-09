@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRightFromSquareIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -39,39 +38,37 @@ export const metadata: Metadata = {
 
 export default function ResumePage() {
   return (
-    <main className="container mx-auto flex min-h-screen flex-col items-center justify-center gap-8 px-4 py-28 text-center text-zinc-100">
-      <div className="flex flex-col gap-3">
-        <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
-          My <span className="text-accent">Resume</span>
-        </h1>
-        <p className="text-zinc-400">
-          A preview of my experience, skills, and selected projects.
-        </p>
-      </div>
+    <main className="container mx-auto flex min-h-screen flex-col gap-5 px-4 py-28 text-zinc-100">
+      <header className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="text-3xl font-bold tracking-tight md:text-4xl">
+            My <span className="text-accent">Resume</span>
+          </h1>
+          <p className="mt-2 text-zinc-400">
+            View the full document in your browser&apos;s PDF viewer.
+          </p>
+        </div>
+        <Button asChild>
+          <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+            Open PDF in new tab
+            <ArrowUpRightFromSquareIcon />
+          </Link>
+        </Button>
+      </header>
 
-      <Link
-        href="/resume.pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Open the full resume PDF"
-        className="block w-full max-w-5xl overflow-hidden rounded-xl border border-zinc-700 shadow-2xl transition hover:border-accent/70"
+      <iframe
+        src="/resume.pdf"
+        title="David Uwagbale resume PDF"
+        className="h-[calc(100vh-13rem)] min-h-[36rem] w-full rounded-xl border border-zinc-700 bg-white"
       >
-        <Image
-          src={previewImage}
-          alt="Preview of David Uwagbale's resume"
-          width={1200}
-          height={630}
-          priority
-          className="h-auto w-full"
-        />
-      </Link>
-
-      <Button asChild size="lg">
-        <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-          Open full resume (PDF)
-          <ArrowUpRightFromSquareIcon />
-        </Link>
-      </Button>
+        <p className="p-4 text-zinc-900">
+          Your browser can&apos;t display embedded PDFs.{" "}
+          <Link className="underline" href="/resume.pdf" target="_blank">
+            Open the resume PDF
+          </Link>
+          .
+        </p>
+      </iframe>
     </main>
   );
 }

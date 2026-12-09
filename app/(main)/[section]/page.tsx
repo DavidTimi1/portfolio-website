@@ -70,7 +70,7 @@ export async function generateMetadata({
       title: sectionInfo.title,
       description: sectionInfo.description,
       url: canonicalUrl,
-      images: `${BASE_URL}/assets/banner.png`,
+      images: `${BASE_URL}/assets/resume-preview.png`,
     },
     twitter: {
       card: "summary_large_image",
@@ -78,6 +78,7 @@ export async function generateMetadata({
       creator: "@DavidTimi_1",
       title: sectionInfo.title,
       description: sectionInfo.description,
+      images: `${BASE_URL}/assets/resume-preview.png`,
     },
     alternates: {
       canonical: `https://davidtimi1-github-io.vercel.app/${sectionKey}`,
