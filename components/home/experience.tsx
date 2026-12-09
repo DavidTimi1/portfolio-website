@@ -98,7 +98,7 @@ function WorkExperienceSection() {
                         WORK <span className="text-accent italic">HISTORY</span>
                     </h2>
                     <Button asChild>
-                        <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                        <Link href="/resume">
                             <span className="hidden md:block">Resume</span>
                             <span className="sr-only">Resume</span>
                             <ArrowUpRightFromSquareIcon />

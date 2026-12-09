@@ -97,7 +97,7 @@ export default function Hero() {
 
                         <div className="flex flex-col gap-4 items-center justify-center md:flex-row">
                             <Button asChild className="bg-white text-black hover:bg-zinc-200 border-none rounded-full px-8 py-6 text-lg font-bold">
-                                <Link autoFocus href="/resume.pdf" target="_blank">
+                                <Link autoFocus href="/resume">
                                     View Resume
                                     <ArrowUpRightFromSquareIcon />
                                 </Link>
